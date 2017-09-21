@@ -4,15 +4,15 @@ Over the years I've seen great contribution from the community with tools that e
 
 There are three plugins in the package. 
 
-TFS integration modification (allow multiple developers to share the same AOS while still having their own workspace) * 
-DEV_Toolbar, which adds a function bar and tabs to the development IDE. ** 
-X++ Editor extensions. ***
+* TFS integration modification (allow multiple developers to share the same AOS while still having their own workspace) 
+* DEV_Toolbar, which adds a function bar and tabs to the development IDE. 
+* X++ Editor extensions. 
 
 Credit to the creators of the following resources:
 
 * [Martin Dráb] TFS Workspaces in AX2012: Private workspace in shared AOS.
-** [Max Belugin] DEV_Toolbar: tabax for AX2012
-*** [José Antonio Estevan] MSDYN AX 2012 X++ Editor Extensions Beta 2  
+* [Max Belugin] DEV_Toolbar: tabax for AX2012
+* [José Antonio Estevan] MSDYN AX 2012 X++ Editor Extensions Beta 2  
 
 See DOCUMENTATION for more information.
 
